@@ -1,0 +1,3 @@
+C:\Users\Administrator\Desktop\WebGal_Terre\Exported_Games\baisi\web\game\figure\*.png filter=lfs diff=lfe erge=lfs -text
+C:\Users\Administrator\Desktop\WebGal_Terre\Exported_Games\baisi\web\game\background\*.png filter=lfs diff=lfe erge=lfs -text
+C:\Users\Administrator\Desktop\WebGal_Terre\Exported_Games\baisi\web\game\bgm\*.wav filter=lfs diff=lfe erge=lfs -text
